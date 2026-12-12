@@ -1,10 +1,14 @@
 # 🧩 NetPuzzle Solver
 
-\<p align="center">   \<b>An AI-based NetPuzzle 11 Solver using BFS, DFS, A\* and AC-3\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pygame-Game%20Interface-green](https://img.shields.io/badge/Pygame-Game%20Interface-green)" />   \<img src="[https://img.shields.io/badge/AI-Search%20Algorithms-purple](https://img.shields.io/badge/AI-Search%20Algorithms-purple)" />   \<img src="[https://img.shields.io/badge/Project-University-orange](https://img.shields.io/badge/Project-University-orange)" /> \</p>
-
-\<p align="center">   \<a href="README.fa.md">🇮🇷 فارسی\</a> | 🇬🇧 English \</p>
+<p align="center">
+  <b>An AI-based NetPuzzle 11 Solver using BFS, DFS, A* and AC-3</b>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pygame-Game%20Interface-green" alt="Pygame">
+  <img src="https://img.shields.io/badge/AI-Search%20Algorithms-purple" alt="AI">
+  <img src="https://img.shields.io/badge/Project-University-orange" alt="University Project">
+</p>
 
 ---
 
